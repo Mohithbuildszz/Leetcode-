@@ -1,18 +1,17 @@
 class Solution {
     public boolean areNumbersAscending(String s) {
-        String[] words = s.split(" ");
-        int prev = 0;
-        for (int i = 0; i < words.length; i++) {
-            if (Character.isDigit(words[i].charAt(0))) {
-                int curr = Integer.parseInt(words[i]);
-                        if (curr <= prev) {
-                        return false;
-                    }
-                    prev = curr;
-
-            }
+      String[] words = s.split(" ");
+      int previous = 0;
+      int n = words.length;
+      for(int i=0;i<n;i++){
+        if(Character.isDigit(words[i].charAt(0))){
+          int current = Integer.parseInt(words[i]); 
+         if(current <= previous){
+            return false;
         }
-
-        return true;
+        previous = current;
+      }
+    }
+      return true;
     }
 }
