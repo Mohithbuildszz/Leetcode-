@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2643-row-with-maximum-ones](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2747-count-zero-request-servers) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3024-type-of-triangle](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3024-type-of-triangle/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Mohithbuildszz/Leetcode-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0392-is-subsequence/) | Easy |
 | [0455-assign-cookies](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2747-count-zero-request-servers) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3024-type-of-triangle](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3024-type-of-triangle/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
