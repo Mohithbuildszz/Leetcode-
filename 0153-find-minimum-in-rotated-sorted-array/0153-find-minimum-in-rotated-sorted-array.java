@@ -1,19 +1,11 @@
 class Solution {
     public int findMin(int[] nums) {
+        int min = Integer.MAX_VALUE;
         int n = nums.length;
-        int left = 0;
-        int right = n - 1;
-        int ans = Integer.MAX_VALUE;
-        while(left<=right){
-            int mid = (left+right) / 2;
-            if(nums[left] <= nums[mid]){
-            ans = Math.min(ans, nums[left]);
-                left = mid + 1;
-            } else {
-                ans = Math.min(ans,nums[mid]);
-                right = mid - 1;
-            }
+        Arrays.sort(nums);
+        for(int i=0;i<n;i++){
+         min = Math.min(min,nums[i]);
         }
-        return ans;
+        return min;
     }
 }
