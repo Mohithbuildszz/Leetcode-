@@ -5,11 +5,10 @@ class Solution {
         return result;
     }
 
-    public void inorder(TreeNode node, List<Integer> result) {
-        if(node == null) return;
-
-        inorder(node.left, result);
-        result.add(node.val);
-        inorder(node.right, result);
+    public void inorder(TreeNode root, List<Integer> result) {
+        if(root == null) return;
+        inorder(root.left, result);
+        result.add(root.val);
+        inorder(root.right, result);
     }
 }
