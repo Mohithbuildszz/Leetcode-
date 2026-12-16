@@ -1,4 +1,4 @@
 
 SELECT tweet_id
-FROM Tweets t
-WHERE LENGTH(t.content) > 15;
+FROM Tweets 
+WHERE LENGTH(content) > 15;
