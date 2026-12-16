@@ -484,15 +484,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -600,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
