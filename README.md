@@ -489,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0543-diameter-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -497,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0543-diameter-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0543-diameter-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Binary Tree
 |  |
@@ -506,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0543-diameter-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0543-diameter-of-binary-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -647,4 +650,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0258-add-digits/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
