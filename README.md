@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1903-largest-odd-number-in-string](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1901-find-a-peak-element-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohithbuildszz/Leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Mohithbuildszz/Leetcode-/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
