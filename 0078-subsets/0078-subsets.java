@@ -4,11 +4,14 @@ class Solution {
         ArrayList<Integer> current = new ArrayList<>();
         backtrack(0,current,ans,nums,nums.length);
         return ans;
-    } private void backtrack(int index,List<Integer> current,List<List<Integer>> ans,int[] nums,int n){
+    } 
+    
+private void backtrack(int index,List<Integer> current,List<List<Integer>> ans,int[] nums,int n){
 if(index == n){
    ans.add(new ArrayList<>(current));
    return;
 }
+
 current.add(nums[index]);
 backtrack(index+1,current,ans,nums,n);
 
