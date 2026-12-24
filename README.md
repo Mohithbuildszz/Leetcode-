@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0118-pascals-triangle/) | Easy |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0645-set-mismatch](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0645-set-mismatch) |
@@ -698,4 +700,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0022-generate-parentheses/) | Medium |
+| [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
