@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0048-rotate-image](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0056-merge-intervals/) | Medium |
@@ -706,5 +707,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0022-generate-parentheses/) | Medium |
+| [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0078-subsets/) | Medium |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
