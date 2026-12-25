@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0319-bulb-switcher/) | Medium |
+| [0371-sum-of-two-integers](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0371-sum-of-two-integers) |
 | [0441-arranging-coins](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0078-subsets/) | Medium |
 | [0268-missing-number](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0371-sum-of-two-integers](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0645-set-mismatch) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/Mohithbuildszz/Leetcode-/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Mohithbuildszz/Leetcode-/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
