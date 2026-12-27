@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/maximum-reachable-level">4153. Maximum Reachable Level</a></h2><h3>Easy</h3><hr><p>You are given four integers <code>x</code>, <code>fastRate</code>, <code>slowRate</code>, and <code>t</code>, where <code>x</code> is the current level and <code>t</code> is the total available time in minutes.</p>
+<h2><a href="https://leetcode.com/problems/maximum-reachable-level">4516. Maximum Reachable Level</a></h2><h3>Easy</h3><hr><p>You are given four integers <code>x</code>, <code>fastRate</code>, <code>slowRate</code>, and <code>t</code>, where <code>x</code> is the current level and <code>t</code> is the total available time in minutes.</p>
 
 <p>Advancing from any level <code>p</code> to level <code>p + 1</code> follows these rules:</p>
 
