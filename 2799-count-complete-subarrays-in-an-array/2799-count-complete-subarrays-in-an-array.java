@@ -5,17 +5,20 @@ class Solution {
         for(int i=0;i<n;i++){
             total.add(nums[i]);
         }
-        int totalDisinct = total.size();
+        int totalSubArray = total.size();
+          HashMap<Integer, Integer> map = new HashMap<>();
+        int left = 0;
         int count = 0;
-        for(int i=0;i<n;i++){
-        HashSet<Integer> SubArray = new HashSet<>();
-            for(int j=i;j<n;j++){
-                SubArray.add(nums[j]);
-                int Subarray = SubArray.size();
-                if(totalDisinct == Subarray){
-                    count++;
-                }
-            }
+        for(int right = 0;right<n;right++){
+          map.put(nums[right],map.getOrDefault(nums[right], 0) + 1);
+          while (map.size() == totalSubArray){
+            count += n-right;
+            map.put(nums[left],map.get(nums[left]) - 1);
+            if (map.get(nums[left]) == 0) {
+                map.remove(nums[left]);
+}
+left++;
+          }
         }
         return count;
     }
