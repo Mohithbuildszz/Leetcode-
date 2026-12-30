@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0040-combination-sum-ii/) | Medium |
 | [0048-rotate-image](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0053-maximum-subarray) |
@@ -718,6 +719,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Mohithbuildszz/Leetcode-/tree/main/0078-subsets/) | Medium |
 ## Algorithm X
