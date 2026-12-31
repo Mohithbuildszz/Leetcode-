@@ -726,4 +726,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/Mohithbuildszz/Leetcode-/tree/master/0051-n-queens) |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Mohithbuildszz/Leetcode-/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
