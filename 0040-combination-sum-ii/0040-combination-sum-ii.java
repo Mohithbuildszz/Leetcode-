@@ -1,42 +1,34 @@
 class Solution {
     public List<List<Integer>> combinationSum2(int[] candidates, int target) {
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> result = new ArrayList<>();
-        Arrays.sort(candidates);
-        recursion(0, target, result, candidates, ans);
-        return ans;
-    }
-
-    public void recursion(int index, int target, List<Integer> result, int[] candidates, List<List<Integer>> ans) {
-        if (target == 0) {
-            ans.add(new ArrayList<>(result));
+       List<List<Integer>> result = new ArrayList<>();
+       List<Integer> current =  new ArrayList<>();
+      Arrays.sort(candidates);
+      recursion(0,target, result,current,candidates);
+      return result;
+    } private void recursion(int index,int target,List<List<Integer>> result,List<Integer> current, int[] candidates){
+        if(target == 0){
+            result.add(new ArrayList<>(current));
             return;
         }
-        if (target < 0 || index == candidates.length) {
+        if(target < 0 || index >= candidates.length){
             return;
         }
-
-        // 1. Pick the current element
-        result.add(candidates[index]);
-        recursion(index + 1, target - candidates[index], result, candidates, ans);
-        result.remove(result.size() - 1);
-
-        // 2. Not-pick: jump directly to the next distinct element using upperBound
-        int nextIndex = upperBound(candidates, index + 1, candidates[index]);
-        recursion(nextIndex, target, result, candidates, ans);
-    }
-
-    // Finds the first index >= low where candidates[index] > targetVal
-    private int upperBound(int[] candidates, int low, int targetVal) {
-        int high = candidates.length;
-        while (low < high) {
+        current.add(candidates[index]);
+        recursion(index + 1, target - candidates[index], result,current,candidates);
+        current.remove(current.size() - 1);
+        int nextIndex = upperBound(  candidates, index + 1, candidates[index]);
+        recursion(nextIndex,  target, result, current , candidates );
+    } private int upperBound(int[] candidates, int low, int value){
+        int n = candidates.length;
+        int high = n - 1;
+        while(low <= high){
             int mid = low + (high - low) / 2;
-            if (candidates[mid] <= targetVal) {
+            if(candidates[mid] <= value){
                 low = mid + 1;
             } else {
-                high = mid;
+                high = mid - 1;
             }
         }
-        return low;
+        return low; 
     }
 }
